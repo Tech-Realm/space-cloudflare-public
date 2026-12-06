@@ -1,0 +1,24 @@
+checks:
+  - name: "cloudflared-installed"
+    run: "cloudflared --version"
+    expect_regex: "cloudflared version"
+    expect_exit: 0
+    network: false
+  - name: "scripts-parse"
+    run: "sh -n code/quick_tunnel.sh && sh -n code/e2e_check.sh && sh -n code/fast_share.sh && echo ok"
+    expect_stdout: "ok"
+    expect_exit: 0
+    network: false
+  - name: "fast-share-link"
+    description: "fast_share.sh makes a symlink under a random token and prints a link"
+    run: "d=$(mktemp -d) && SHARE_ROOT=$d SHARE_BASE_URL=https://share.example.com sh code/fast_share.sh outcome/fixtures/site/index.html && ls $d/*/index.html >/dev/null && rm -rf $d"
+    expect_regex: "^https://share\\.example\\.com/[a-z0-9]{16}/index\\.html"
+    expect_exit: 0
+    network: false
+  - name: "quick-tunnel-e2e"
+    description: "a fixture page is fetched through a real trycloudflare URL"
+    run: "sh code/e2e_check.sh"
+    expect_regex: "^ok quick tunnel"
+    expect_exit: 0
+    timeout: 180
+    network: true

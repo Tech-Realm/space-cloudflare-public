@@ -1,0 +1,9 @@
+id: cloudflare-public
+title: "Cloudflare (public packs)"
+category: infra
+category_title: "Infra"
+visibility: public-approved
+owner: waleed
+description: "Public packs from the cloudflare space: 3 complete public packs."
+license: MIT
+env: [CLOUDFLARE_ACCOUNT_ID, CLOUDFLARE_API_TOKEN, CLOUDFLARE_TUNNEL_ID, CLOUDFLARE_ZONE_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY]

@@ -1,0 +1,96 @@
+{
+  "1.1.0": {
+    "at": "2026-12-06",
+    "cost": {
+      "api_usd": null,
+      "compute_secs_avg": 18.06
+    },
+    "env": "darwin-a8f040c2",
+    "failed": [],
+    "history": [
+      {
+        "at": "2026-12-04T10:11:01",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "trycloudflare",
+        "run": "r_5063a767c5",
+        "secs": 9.53
+      },
+      {
+        "at": "2026-12-04T17:56:21",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "trycloudflare",
+        "run": "r_92cd6734d4",
+        "secs": 9.83
+      },
+      {
+        "at": "2026-12-04T17:56:50",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "trycloudflare",
+        "run": "r_b56905ba70",
+        "secs": 29.38
+      },
+      {
+        "at": "2026-12-04T17:57:08",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "trycloudflare",
+        "run": "r_5304f9be82",
+        "secs": 17.42
+      },
+      {
+        "at": "2026-12-04T18:08:08",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "trycloudflare",
+        "run": "r_d7f02f38fa",
+        "secs": 9.79
+      },
+      {
+        "at": "2026-12-04T18:08:44",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "trycloudflare",
+        "run": "r_b7d5eaafe1",
+        "secs": 35.79
+      },
+      {
+        "at": "2026-12-04T18:09:07",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "trycloudflare",
+        "run": "r_5a405acc73",
+        "secs": 23.5
+      },
+      {
+        "at": "2026-12-06T14:50:09",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "trycloudflare",
+        "run": "r_be4c141331",
+        "secs": 9.26
+      }
+    ],
+    "inputs": "default",
+    "ok": true,
+    "passed": 4,
+    "reliability": {
+      "ok": 8,
+      "total": 8
+    },
+    "route": "trycloudflare",
+    "run": "r_be4c141331",
+    "secs": 9.26,
+    "total": 4
+  }
+}

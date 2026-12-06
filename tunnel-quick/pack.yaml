@@ -1,0 +1,31 @@
+name: tunnel-quick
+version: 1.1.0
+category: cloudflare
+summary: "Expose a local port on a temporary https://*.trycloudflare.com URL with no account or key, plus the 'fast share' pattern (unguessable path on a static server behind a named tunnel)."
+needs:
+  env: []
+  tools: ["cloudflared", "curl", "python3", "dig"]
+tested_with: ["claude-opus-5-5"]
+license: "MIT"
+rights: "Our own written spec and code (Tech Realm). Third-party APIs are used under their own terms; no third-party code copied."
+status: tested
+public_candidate: true
+note: "all four checks run 2026-12-03 on the owner's Mac"
+routes:
+  - id: trycloudflare
+    cost: free
+    run: "sh code/quick_tunnel.sh <port>"
+    needs: {tools: ["cloudflared"], env: []}
+    note: "no account, no key"
+level: L0
+outcome_id: "tunnel-quick"
+outcome: "Expose a local port on a temporary https://*.trycloudflare.com URL with no account or key, plus the 'fast share' pattern (unguessable path on a static server behind a named tunnel)."
+inputs: "see spec/SPEC.md Steps"
+tools: "cloudflared, curl, python3, dig"
+compute: own
+domain_knowledge: "spec/SPEC.md + spec/source.md"
+evidence: "none yet"
+compatibility: "macOS 15+ (author machine); others untested"
+paid_required: false
+own_route: trycloudflare
+authored_by: agent:content
